@@ -120,14 +120,14 @@ def wilson_sheet(text: str, model: str, year: int | None, url: str) -> dict | No
     if year:
         sheet["year"] = year
     sheet["pattern"] = {"mains": int(pattern[1]), "crosses": int(pattern[2])}
+    start = re.search(r"Start mains at (head|throat|top|bottom)", flat, flags=re.IGNORECASE)
+    if start:
+        sheet["mains_start"] = {"top": "head", "bottom": "throat"}.get(start[1].lower(), start[1].lower())
     if tension := re.search(r"(\d{2}) ?- ?(\d{2}) lbs?\.? \((\d{2}) ?- ?(\d{2}) kgs?\.?\)", flat):
         sheet["tension"] = {"kg": [int(tension[3]), int(tension[4])], "lb": [int(tension[1]), int(tension[2])]}
-    start = re.search(r"Start mains at (head|throat|top|bottom)", flat, flags=re.IGNORECASE)
     skip = re.search(r"Mains skip ([^.]*)\.", flat, flags=re.IGNORECASE)
     mains_tie = re.search(r"Tie off mains at ([^.]*)\.", flat, flags=re.IGNORECASE)
     mains = {}
-    if start:
-        mains["start"] = {"top": "head", "bottom": "throat"}.get(start[1].lower(), start[1].lower())
     if mains_tie:
         mains["tie_off"] = holes(mains_tie[1])
     if skip:
@@ -154,11 +154,11 @@ def wilson_sheet(text: str, model: str, year: int | None, url: str) -> dict | No
     if_two = re.search(r"If two-?piece stringing:(.*?)(Stringing Instructions|Recommended|$)", flat,
                        flags=re.IGNORECASE)
     if one:
-        piece = {"length_m": metres(one[2]), "mains": dict(mains)}
+        piece = {"length_m": metres(one[2])} | ({"mains": dict(mains)} if mains else {})
         piece["crosses"] = crosses((one_part or if_one or flat)[1] if (one_part or if_one) else flat)
         sheet["one_piece"] = piece
     if two:
-        piece = {"mains_m": metres(two[2]), "crosses_m": metres(two[4]), "mains": dict(mains)}
+        piece = {"mains_m": metres(two[2]), "crosses_m": metres(two[4])} | ({"mains": dict(mains)} if mains else {})
         if two_part or if_two:
             piece["crosses"] = crosses((two_part or if_two)[1])
         sheet["two_pieces"] = piece
@@ -220,10 +220,10 @@ def head_sheet(text: str, model: str, document: str, page: int | None) -> dict |
     if year:
         sheet["year"] = int(year[1])
     sheet["pattern"] = {"mains": mains_count, "crosses": crosses_count}
+    sheet["mains_start"] = "head" if re.search(r"Start at the top", mains_part[1]) else "throat"
     if tension := re.search(r"Tension: (\d{2}) ?- ?(\d{2}) kg / (\d{2}) ?- ?(\d{2}) lbs", flat):
         sheet["tension"] = {"kg": [int(tension[1]), int(tension[2])], "lb": [int(tension[3]), int(tension[4])]}
     mains_text = mains_part[1]
-    start = "head" if re.search(r"Start at the top", mains_text) else "throat"
     skip = re.search(r"skipping holes (.*?)\. Tie off", mains_text)
     tie = re.search(r"Tie off at holes? (.*?)\.", mains_text)
     crosses_text = crosses_part[1]
@@ -233,9 +233,8 @@ def head_sheet(text: str, model: str, document: str, page: int | None) -> dict |
     if skip:
         sheet["mains_skip"] = head_holes(skip[1], per_side)
     two = {"mains_m": metres(pattern[2]), "crosses_m": metres(pattern[4])}
-    two["mains"] = {"start": start}
     if tie:
-        two["mains"]["tie_off"] = head_holes(tie[1], per_side)
+        two["mains"] = {"tie_off": head_holes(tie[1], per_side)}
     crosses: dict = {}
     if knot:
         crosses["starting_knot"] = head_holes(knot[1], per_side)[0]

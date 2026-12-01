@@ -3,11 +3,11 @@ brand: Wilson
 model: Blade 100UL
 year: 2019
 pattern: {mains: 16, crosses: 19}
+mains_start: head
 mains_skip: [8H, 8T]
 one_piece:
   length_m: 11.6
   mains:
-    start: head
     tie_off: [6H]
   crosses:
     start: 8H
@@ -16,7 +16,6 @@ two_pieces:
   mains_m: 6.1
   crosses_m: 5.5
   mains:
-    start: head
     tie_off: [6H]
   crosses:
     start: 8H

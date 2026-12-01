@@ -3,6 +3,7 @@ brand: Wilson
 model: Blade 100L v9
 year: 2023
 pattern: {mains: 16, crosses: 19}
+mains_start: head
 tension:
   kg: [23, 27]
   lb: [50, 60]
@@ -10,7 +11,6 @@ mains_skip: [8H, 8T]
 one_piece:
   length_m: 11.6
   mains:
-    start: head
     tie_off: [7H]
   crosses:
     start: 8H
@@ -19,7 +19,6 @@ two_pieces:
   mains_m: 6.1
   crosses_m: 5.5
   mains:
-    start: head
     tie_off: [7H]
   crosses:
     start: 8H

@@ -20,6 +20,7 @@ brand: Wilson
 model: Blade 98 16x19 v10
 year: 2026
 pattern: {mains: 16, crosses: 19}
+mains_start: head
 tension:
   kg: [21, 26]
   lb: [47, 57]
@@ -27,7 +28,6 @@ mains_skip: [8H, 8T]
 one_piece:
   length_m: 11.0
   mains:
-    start: head
     tie_off: [6H]
   crosses:
     start: 8H
@@ -43,8 +43,9 @@ status: proposed
   du livret de cordage de l'application ; les fiches qui numérotent autrement (HEAD : de 1 au centre de la gorge
   jusqu'au centre de la tête) sont converties.
 - **Le format** est décrit par [schema/racket.schema.json](schema/racket.schema.json) : marque, modèle, année,
-  tamis (cm² et in²), plan, fourchette de tension, trous sautés et partagés, départ des montants, nœuds et longueurs
-  en une corde et en deux cordes, source, statut et contributeurs.
+  tamis (cm² et in²), plan, **départ des montants** (`mains_start` : `head`, en tête, ou `throat`, à la gorge),
+  fourchette de tension, trous sautés et partagés, nœuds et longueurs en une corde et en deux cordes, source, statut
+  et contributeurs.
 - **Le statut** : `proposed` (proposée) tant que personne ne l'a vérifiée ; `verified` (vérifiée) une fois confirmée
   par la fiche du fabricant ou par plusieurs cordeurs.
 

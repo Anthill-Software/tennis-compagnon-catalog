@@ -3,6 +3,7 @@ brand: HEAD
 model: Graphene 360+ Speed MP Lite
 year: 2021
 pattern: {mains: 16, crosses: 19}
+mains_start: head
 tension:
   kg: [22, 26]
   lb: [48, 57]
@@ -11,7 +12,6 @@ two_pieces:
   mains_m: 6.5
   crosses_m: 5.5
   mains:
-    start: head
     tie_off: [8H]
   crosses:
     starting_knot: 6H

@@ -3,6 +3,7 @@ brand: Wilson
 model: Burn 95
 year: 2016
 pattern: {mains: 16, crosses: 20}
+mains_start: throat
 tension:
   kg: [23, 27]
   lb: [50, 60]
@@ -10,7 +11,6 @@ mains_skip: [7T, 9T, 7H, 9H]
 one_piece:
   length_m: 11.6
   mains:
-    start: throat
     tie_off: [6T]
   crosses:
     start: 7T
@@ -19,7 +19,6 @@ two_pieces:
   mains_m: 6.1
   crosses_m: 5.5
   mains:
-    start: throat
     tie_off: [6T]
   crosses:
     start: 7H

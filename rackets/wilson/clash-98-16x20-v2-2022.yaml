@@ -3,6 +3,7 @@ brand: Wilson
 model: Clash 98 16x20 v2
 year: 2022
 pattern: {mains: 16, crosses: 20}
+mains_start: throat
 tension:
   kg: [21, 26]
   lb: [50, 60]
@@ -10,7 +11,6 @@ mains_skip: [7H, 9H, 7T, 9T]
 one_piece:
   length_m: 11.6
   mains:
-    start: throat
     tie_off: [6H]
   crosses:
     start: 7H
@@ -19,7 +19,6 @@ two_pieces:
   mains_m: 6.1
   crosses_m: 5.5
   mains:
-    start: throat
     tie_off: [6H]
   crosses:
     start: 7H

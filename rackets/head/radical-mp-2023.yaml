@@ -4,6 +4,7 @@ model: Radical MP
 year: 2023
 head_size: {cm2: 630, in2: 98}
 pattern: {mains: 16, crosses: 19}
+mains_start: head
 tension:
   kg: [22, 26]
   lb: [48, 57]
@@ -12,7 +13,6 @@ two_pieces:
   mains_m: 6.5
   crosses_m: 5.5
   mains:
-    start: head
     tie_off: [7H]
   crosses:
     starting_knot: 6H

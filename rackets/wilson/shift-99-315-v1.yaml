@@ -3,6 +3,7 @@ brand: Wilson
 model: Shift 99 315 v1
 year: 2023
 pattern: {mains: 18, crosses: 20}
+mains_start: throat
 tension:
   kg: [23, 27]
   lb: [50, 60]
@@ -10,7 +11,6 @@ mains_skip: [8H, 10H, 8T, 10T]
 one_piece:
   length_m: 12.1
   mains:
-    start: throat
     tie_off: [9H]
   crosses:
     start: 8H
@@ -19,7 +19,6 @@ two_pieces:
   mains_m: 6.7
   crosses_m: 5.5
   mains:
-    start: throat
     tie_off: [9H]
   crosses:
     start: 8H

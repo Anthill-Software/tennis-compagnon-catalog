@@ -3,6 +3,7 @@ brand: Wilson
 model: Ultra Pro(16x19)
 year: 2022
 pattern: {mains: 16, crosses: 19}
+mains_start: throat
 tension:
   kg: [23, 27]
   lb: [50, 60]
@@ -10,7 +11,6 @@ mains_skip: [8T, 8H]
 one_piece:
   length_m: 10.7
   mains:
-    start: throat
     tie_off: [6T]
   crosses:
     start: 8T
@@ -19,7 +19,6 @@ two_pieces:
   mains_m: 5.8
   crosses_m: 4.9
   mains:
-    start: throat
     tie_off: [6T]
   crosses:
     start: 8H

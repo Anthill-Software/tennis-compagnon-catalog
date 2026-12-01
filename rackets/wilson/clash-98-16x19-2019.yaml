@@ -3,14 +3,11 @@ brand: Wilson
 model: Clash 98 16x19
 year: 2019
 pattern: {mains: 16, crosses: 19}
+mains_start: head
 mains_skip: [7H, 9H, 7T, 9T]
 one_piece:
   length_m: 11.0
-  mains: {start: head}
   crosses: {}
-two_pieces:
-  mains_m: 6.1
-  crosses_m: 5.2
-  mains: {start: head}
+two_pieces: {mains_m: 6.1, crosses_m: 5.2}
 source: {type: manufacturer, url: 'https://storage.googleapis.com/wilson-public/stringing/Clash98_16x19_2019.pdf'}
 status: proposed

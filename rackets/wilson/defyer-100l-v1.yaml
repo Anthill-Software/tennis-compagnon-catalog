@@ -3,6 +3,7 @@ brand: Wilson
 model: Defyer 100L v1
 year: 2026
 pattern: {mains: 16, crosses: 19}
+mains_start: head
 tension:
   kg: [21, 26]
   lb: [47, 57]
@@ -11,7 +12,6 @@ two_pieces:
   mains_m: 6.1
   crosses_m: 6.1
   mains:
-    start: head
     tie_off: [7H]
   crosses:
     start: 7H

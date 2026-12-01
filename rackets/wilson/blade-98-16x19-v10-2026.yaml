@@ -3,6 +3,7 @@ brand: Wilson
 model: Blade 98 16x19 v10
 year: 2026
 pattern: {mains: 16, crosses: 19}
+mains_start: head
 tension:
   kg: [21, 26]
   lb: [47, 57]
@@ -10,7 +11,6 @@ mains_skip: [8H, 8T]
 one_piece:
   length_m: 11.0
   mains:
-    start: head
     tie_off: [6H]
   crosses:
     start: 8H
@@ -19,7 +19,6 @@ two_pieces:
   mains_m: 6.1
   crosses_m: 5.2
   mains:
-    start: head
     tie_off: [6H]
   crosses:
     start: 8H

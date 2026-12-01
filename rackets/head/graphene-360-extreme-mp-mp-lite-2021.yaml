@@ -3,6 +3,7 @@ brand: HEAD
 model: Graphene 360+ Extreme MP & MP Lite
 year: 2021
 pattern: {mains: 16, crosses: 19}
+mains_start: throat
 tension:
   kg: [24, 28]
   lb: [52, 62]
@@ -11,7 +12,6 @@ two_pieces:
   mains_m: 6.5
   crosses_m: 5.5
   mains:
-    start: throat
     tie_off: [8T]
   crosses:
     starting_knot: 6H

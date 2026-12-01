@@ -34,6 +34,16 @@ body:
       placeholder: 16 × 19
     validations:
       required: true
+  - type: dropdown
+    id: mains_start
+    attributes:
+      label: Départ des montants / Mains start
+      options:
+        - En tête / At the head
+        - À la gorge / At the throat
+        - Je ne sais pas / I don't know
+    validations:
+      required: true
   - type: input
     id: head_size
     attributes:
@@ -48,9 +58,8 @@ body:
     id: mains
     attributes:
       label: Montants / Mains
-      description: Départ (tête ou gorge), trous sautés, trous partagés, nœuds. / Start (head or throat), skipped holes, shared holes, tie-offs.
+      description: Trous sautés, trous partagés, nœuds. / Skipped holes, shared holes, tie-offs.
       placeholder: |
-        Départ : tête
         Trous sautés : 8H, 8T
         Nœud : 6H
   - type: textarea

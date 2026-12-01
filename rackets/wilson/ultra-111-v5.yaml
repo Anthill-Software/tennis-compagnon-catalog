@@ -3,6 +3,7 @@ brand: Wilson
 model: Ultra 111 v5
 year: 2025
 pattern: {mains: 16, crosses: 18}
+mains_start: throat
 tension:
   kg: [21, 26]
   lb: [47, 57]
@@ -11,7 +12,6 @@ two_pieces:
   mains_m: 6.4
   crosses_m: 5.8
   mains:
-    start: throat
     tie_off: [8T]
   crosses:
     start: 8H

@@ -5,97 +5,256 @@
   "description": "One racket of the Tennis Compagnon catalogue: its pattern and how to string it. Holes are counted from the centre of the head (H) or of the throat (T), on each side: 8H is the eighth hole from the centre of the head.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["brand", "model", "pattern", "source", "status"],
+  "required": [
+    "brand",
+    "model",
+    "pattern",
+    "source",
+    "status"
+  ],
   "properties": {
-    "brand": {"type": "string", "minLength": 1},
-    "model": {"type": "string", "minLength": 1},
-    "year": {"type": "integer", "minimum": 1970, "maximum": 2100, "description": "Model year."},
+    "brand": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1970,
+      "maximum": 2100,
+      "description": "Model year."
+    },
     "head_size": {
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "cm2": {"type": "number", "minimum": 400, "maximum": 900},
-        "in2": {"type": "number", "minimum": 60, "maximum": 140}
+        "cm2": {
+          "type": "number",
+          "minimum": 400,
+          "maximum": 900
+        },
+        "in2": {
+          "type": "number",
+          "minimum": 60,
+          "maximum": 140
+        }
       }
     },
     "pattern": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["mains", "crosses"],
+      "required": [
+        "mains",
+        "crosses"
+      ],
       "properties": {
-        "mains": {"type": "integer", "minimum": 10, "maximum": 22},
-        "crosses": {"type": "integer", "minimum": 10, "maximum": 24}
+        "mains": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 22
+        },
+        "crosses": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 24
+        }
       }
+    },
+    "mains_start": {
+      "enum": [
+        "head",
+        "throat"
+      ],
+      "description": "Where the mains start: at the head or at the throat, whatever the method."
     },
     "tension": {
       "type": "object",
       "additionalProperties": false,
       "description": "The manufacturer's range, low then high.",
       "properties": {
-        "kg": {"$ref": "#/$defs/range"},
-        "lb": {"$ref": "#/$defs/range"}
+        "kg": {
+          "$ref": "#/$defs/range"
+        },
+        "lb": {
+          "$ref": "#/$defs/range"
+        }
       }
     },
-    "length_m": {"type": "number", "minimum": 5, "maximum": 15, "description": "Total length the manufacturer gives."},
-    "recommended_string": {"type": "string"},
-    "mains_skip": {"$ref": "#/$defs/holes", "description": "Holes the mains pass over."},
-    "shared_holes": {"$ref": "#/$defs/holes", "description": "Holes taking a main and a cross."},
+    "length_m": {
+      "type": "number",
+      "minimum": 5,
+      "maximum": 15,
+      "description": "Total length the manufacturer gives."
+    },
+    "recommended_string": {
+      "type": "string"
+    },
+    "mains_skip": {
+      "$ref": "#/$defs/holes",
+      "description": "Holes the mains pass over."
+    },
+    "shared_holes": {
+      "$ref": "#/$defs/holes",
+      "description": "Holes taking a main and a cross."
+    },
     "one_piece": {
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "length_m": {"type": "number", "minimum": 5, "maximum": 15},
-        "short_side_m": {"type": "number", "minimum": 1, "maximum": 6},
-        "mains": {"$ref": "#/$defs/mains"},
-        "crosses": {"$ref": "#/$defs/crosses"}
+        "length_m": {
+          "type": "number",
+          "minimum": 5,
+          "maximum": 15
+        },
+        "short_side_m": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "mains": {
+          "$ref": "#/$defs/mains"
+        },
+        "crosses": {
+          "$ref": "#/$defs/crosses"
+        }
       }
     },
     "two_pieces": {
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "mains_m": {"type": "number", "minimum": 2, "maximum": 10},
-        "crosses_m": {"type": "number", "minimum": 2, "maximum": 10},
-        "mains": {"$ref": "#/$defs/mains"},
-        "crosses": {"$ref": "#/$defs/crosses"}
+        "mains_m": {
+          "type": "number",
+          "minimum": 2,
+          "maximum": 10
+        },
+        "crosses_m": {
+          "type": "number",
+          "minimum": 2,
+          "maximum": 10
+        },
+        "mains": {
+          "$ref": "#/$defs/mains"
+        },
+        "crosses": {
+          "$ref": "#/$defs/crosses"
+        }
       }
     },
     "source": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["type"],
-      "anyOf": [{"required": ["url"]}, {"required": ["title"]}, {"required": ["note"]}],
+      "required": [
+        "type"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "url"
+          ]
+        },
+        {
+          "required": [
+            "title"
+          ]
+        },
+        {
+          "required": [
+            "note"
+          ]
+        }
+      ],
       "properties": {
-        "type": {"enum": ["manufacturer", "photo", "measurement"], "description": "Manufacturer's sheet, photo of a strung racket, or the contributor's own measure. Never a protected database (USRSA, ERSA)."},
-        "url": {"type": "string", "format": "uri"},
-        "title": {"type": "string"},
-        "page": {"type": "integer", "minimum": 1},
-        "note": {"type": "string"}
+        "type": {
+          "enum": [
+            "manufacturer",
+            "photo",
+            "measurement"
+          ],
+          "description": "Manufacturer's sheet, photo of a strung racket, or the contributor's own measure. Never a protected database (USRSA, ERSA)."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "title": {
+          "type": "string"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "note": {
+          "type": "string"
+        }
       }
     },
-    "status": {"enum": ["proposed", "verified"], "description": "Verified once confirmed by the manufacturer's sheet or by several stringers."},
-    "contributors": {"type": "array", "items": {"type": "string"}, "uniqueItems": true, "description": "GitHub accounts of those who proposed or checked the sheet."},
-    "notes": {"type": "string"}
+    "status": {
+      "enum": [
+        "proposed",
+        "verified"
+      ],
+      "description": "Verified once confirmed by the manufacturer's sheet or by several stringers."
+    },
+    "contributors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true,
+      "description": "GitHub accounts of those who proposed or checked the sheet."
+    },
+    "notes": {
+      "type": "string"
+    }
   },
   "$defs": {
-    "hole": {"type": "string", "pattern": "^[1-9][0-9]?[HT]$"},
-    "holes": {"type": "array", "items": {"$ref": "#/$defs/hole"}, "uniqueItems": true},
-    "range": {"type": "array", "items": {"type": "number", "minimum": 5, "maximum": 80}, "minItems": 2, "maxItems": 2},
+    "hole": {
+      "type": "string",
+      "pattern": "^[1-9][0-9]?[HT]$"
+    },
+    "holes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/hole"
+      },
+      "uniqueItems": true
+    },
+    "range": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "minimum": 5,
+        "maximum": 80
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
     "mains": {
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "start": {"enum": ["head", "throat"]},
-        "tie_off": {"$ref": "#/$defs/holes"}
+        "tie_off": {
+          "$ref": "#/$defs/holes"
+        }
       }
     },
     "crosses": {
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "starting_knot": {"$ref": "#/$defs/hole"},
-        "start": {"$ref": "#/$defs/hole"},
-        "tie_off": {"$ref": "#/$defs/holes"}
+        "starting_knot": {
+          "$ref": "#/$defs/hole"
+        },
+        "start": {
+          "$ref": "#/$defs/hole"
+        },
+        "tie_off": {
+          "$ref": "#/$defs/holes"
+        }
       }
     }
   }
