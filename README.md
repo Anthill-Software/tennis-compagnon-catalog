@@ -71,13 +71,26 @@ source.
 
 ## Contribuer
 
-Proposer un plan, corriger une fiche ou signaler une erreur : voir [CONTRIBUTING.md](CONTRIBUTING.md). Depuis
-l'application, il suffira de lier son compte GitHub. Chaque proposition est contrôlée automatiquement, puis validée
+Proposer un plan, corriger une fiche ou signaler une erreur : un formulaire sur GitHub
+([nouvelle demande](https://github.com/Anthill-Software/tennis-compagnon-catalog/issues/new/choose)), ou une *pull
+request* ; voir [CONTRIBUTING.md](CONTRIBUTING.md). Depuis l'application, il suffira de lier son compte GitHub. Chaque proposition est contrôlée automatiquement, puis validée
 par un mainteneur.
 
 ```sh
 pip install pyyaml jsonschema
 python3 tools/check.py      # format, champs obligatoires, cohérence du plan
+```
+
+## Le paquet de l'application
+
+À chaque modification de `main`, GitHub Actions contrôle toutes les fiches, puis publie le paquet que l'application
+télécharge quand le réseau est là :
+[catalog.json](https://github.com/Anthill-Software/tennis-compagnon-catalog/releases/download/catalog/catalog.json)
+(toutes les fiches en un fichier, chacune avec son identifiant, son chemin sans extension). L'application en embarque
+aussi une copie, pour fonctionner sans réseau. Le lire ne demande aucun compte.
+
+```sh
+python3 tools/package.py    # écrit dist/catalog.json
 ```
 
 ## Licence

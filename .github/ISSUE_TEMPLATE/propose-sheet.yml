@@ -1,0 +1,82 @@
+name: Proposer une fiche / Propose a sheet
+description: Une raquette absente du catalogue, d'après la fiche du fabricant ou vos relevés. / A racket missing from the catalogue.
+title: "Fiche : <marque> <modèle> <année>"
+labels: ["proposition"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Seules la fiche de cordage du fabricant et vos propres relevés sont acceptés, jamais une base protégée (USRSA, ERSA). Les trous se comptent depuis le centre de la tête (H) ou de la gorge (T) : 8H, 7T.
+        Only the manufacturer's stringing instructions or your own measurements; never a protected database. Holes are counted from the centre of the head (H) or the throat (T).
+  - type: input
+    id: brand
+    attributes:
+      label: Marque / Brand
+      placeholder: Wilson
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Modèle / Model
+      placeholder: Blade 98 16x19 v9
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Année du modèle / Model year
+      placeholder: "2024"
+  - type: input
+    id: pattern
+    attributes:
+      label: Plan (montants × travers) / Pattern (mains × crosses)
+      placeholder: 16 × 19
+    validations:
+      required: true
+  - type: input
+    id: head_size
+    attributes:
+      label: Tamis / Head size
+      placeholder: 632 cm² (98 in²)
+  - type: input
+    id: tension
+    attributes:
+      label: Fourchette de tension / Tension range
+      placeholder: 21 – 26 kg (47 – 57 lb)
+  - type: textarea
+    id: mains
+    attributes:
+      label: Montants / Mains
+      description: Départ (tête ou gorge), trous sautés, trous partagés, nœuds. / Start (head or throat), skipped holes, shared holes, tie-offs.
+      placeholder: |
+        Départ : tête
+        Trous sautés : 8H, 8T
+        Nœud : 6H
+  - type: textarea
+    id: crosses
+    attributes:
+      label: Travers / Crosses
+      description: Premier trou, nœud de départ (deux cordes), nœuds de fin. / First hole, starting knot (two pieces), tie-offs.
+      placeholder: |
+        Départ : 8H
+        Nœud : 7T
+  - type: input
+    id: lengths
+    attributes:
+      label: Longueurs / Lengths
+      placeholder: "Une corde 11 m ; deux cordes 6,1 + 5,2 m"
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Le lien vers la fiche du fabricant, ou comment vous avez relevé le plan (photo jointe bienvenue). / Link to the manufacturer's sheet, or how you measured it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: certification
+    attributes:
+      label: Certification
+      options:
+        - label: Je certifie que cette fiche vient de la fiche du fabricant ou de mes propres relevés, que je n'ai rien copié d'une base protégée (USRSA, ERSA ou leurs reprises), et j'accepte sa publication sous licence CC BY 4.0. / I certify that this comes from the manufacturer's sheet or my own measurements, copied from no protected database, and accept its publication under CC BY 4.0.
+          required: true

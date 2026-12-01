@@ -1,0 +1,43 @@
+# Checks every proposal (format, required fields, coherence of the pattern); on main, publishes the package the
+# app downloads: https://github.com/Anthill-Software/tennis-compagnon-catalog/releases/download/catalog/catalog.json
+name: Catalogue
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml jsonschema
+      - run: python3 tools/check.py
+
+  publish:
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - run: python3 tools/package.py "$GITHUB_SHA"
+      - name: Publish the package
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view catalog >/dev/null 2>&1 || gh release create catalog --title "Catalogue" \
+            --notes "Le paquet du catalogue, refait à chaque modification de main. / The catalogue package, rebuilt on every change to main."
+          gh release upload catalog dist/catalog.json --clobber

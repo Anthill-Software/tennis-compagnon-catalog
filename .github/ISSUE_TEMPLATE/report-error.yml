@@ -1,0 +1,34 @@
+name: Signaler une erreur / Report an error
+description: Une fiche du catalogue est fausse ou incomplète. / A sheet of the catalogue is wrong or incomplete.
+title: "Erreur : <fiche>"
+labels: ["erreur"]
+body:
+  - type: input
+    id: sheet
+    attributes:
+      label: Fiche / Sheet
+      description: Son chemin dans le dépôt, ou la marque et le modèle. / Its path, or brand and model.
+      placeholder: rackets/wilson/blade-98-16x19-v10-2026.yaml
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Ce qui est faux / What is wrong
+      placeholder: Le nœud des montants est en 5H, pas en 6H.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: La fiche du fabricant ou votre relevé qui le montre. / The manufacturer's sheet or your measurement showing it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: certification
+    attributes:
+      label: Certification
+      options:
+        - label: Ma correction vient de la fiche du fabricant ou de mes propres relevés, pas d'une base protégée (USRSA, ERSA). / My correction comes from the manufacturer's sheet or my own measurements, not from a protected database.
+          required: true
