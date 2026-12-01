@@ -1,0 +1,16 @@
+# Wilson Clash 108 16x19
+brand: Wilson
+model: Clash 108 16x19
+year: 2019
+pattern: {mains: 16, crosses: 19}
+mains_skip: [7H, 9H, 7T, 9T]
+one_piece:
+  length_m: 11.0
+  mains: {start: throat}
+  crosses: {}
+two_pieces:
+  mains_m: 6.1
+  crosses_m: 5.2
+  mains: {start: throat}
+source: {type: manufacturer, url: 'https://storage.googleapis.com/wilson-public/stringing/Clash108_16x19_2019.pdf'}
+status: proposed

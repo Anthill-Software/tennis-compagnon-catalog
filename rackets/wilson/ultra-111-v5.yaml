@@ -1,0 +1,20 @@
+# Wilson Ultra 111 v5
+brand: Wilson
+model: Ultra 111 v5
+year: 2025
+pattern: {mains: 16, crosses: 18}
+tension:
+  kg: [21, 26]
+  lb: [47, 57]
+mains_skip: [7H, 9H, 7T, 9T]
+two_pieces:
+  mains_m: 6.4
+  crosses_m: 5.8
+  mains:
+    start: throat
+    tie_off: [8T]
+  crosses:
+    start: 8H
+    tie_off: [5H, 6T]
+source: {type: manufacturer, url: 'https://storage.googleapis.com/wilson-public/stringing/Wilson_Ultra_v5_111.pdf'}
+status: proposed

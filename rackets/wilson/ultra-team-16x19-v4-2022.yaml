@@ -1,0 +1,28 @@
+# Wilson Ultra Team 16x19 v4
+brand: Wilson
+model: Ultra Team 16x19 v4
+year: 2022
+pattern: {mains: 16, crosses: 19}
+tension:
+  kg: [24, 28]
+  lb: [53, 63]
+mains_skip: [8T, 8H]
+one_piece:
+  length_m: 10.7
+  mains:
+    start: throat
+    tie_off: [6T]
+  crosses:
+    start: 8T
+    tie_off: [5H]
+two_pieces:
+  mains_m: 5.8
+  crosses_m: 4.9
+  mains:
+    start: throat
+    tie_off: [6T]
+  crosses:
+    start: 8H
+    tie_off: [5H, 11T]
+source: {type: manufacturer, url: 'https://storage.googleapis.com/wilson-public/stringing/Ultra%20Team%20V4%2016x19%202022.pdf'}
+status: proposed

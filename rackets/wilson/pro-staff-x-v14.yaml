@@ -1,0 +1,28 @@
+# Wilson Pro Staff X v14
+brand: Wilson
+model: Pro Staff X v14
+year: 2023
+pattern: {mains: 16, crosses: 19}
+tension:
+  kg: [23, 27]
+  lb: [50, 60]
+mains_skip: [7T, 9T, 7H, 9H]
+one_piece:
+  length_m: 11.6
+  mains:
+    start: throat
+    tie_off: [6T]
+  crosses:
+    start: 7T
+    tie_off: [5H]
+two_pieces:
+  mains_m: 6.1
+  crosses_m: 5.5
+  mains:
+    start: throat
+    tie_off: [6T]
+  crosses:
+    start: 7H
+    tie_off: [5H, 8T]
+source: {type: manufacturer, url: 'https://storage.googleapis.com/wilson-public/stringing/Wilson_ProStaff_v14_X_StringingInstructions.pdf'}
+status: proposed

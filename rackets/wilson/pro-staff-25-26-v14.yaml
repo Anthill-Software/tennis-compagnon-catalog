@@ -1,0 +1,28 @@
+# Wilson Pro Staff 25 26 v14
+brand: Wilson
+model: Pro Staff 25 26 v14
+year: 2023
+pattern: {mains: 16, crosses: 18}
+tension:
+  kg: [23, 27]
+  lb: [50, 60]
+mains_skip: [7H, 9H, 7T, 9T]
+one_piece:
+  length_m: 11.0
+  mains:
+    start: head
+    tie_off: [6H]
+  crosses:
+    start: 7H
+    tie_off: [6T]
+two_pieces:
+  mains_m: 6.1
+  crosses_m: 5.2
+  mains:
+    start: head
+    tie_off: [6H]
+  crosses:
+    start: 7H
+    tie_off: [5H, 6T]
+source: {type: manufacturer, url: 'https://storage.googleapis.com/wilson-public/stringing/Wilson_ProStaff_v14_25_26_StringingInstructions.pdf'}
+status: proposed

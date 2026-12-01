@@ -1,0 +1,28 @@
+# Wilson Blade 100 v10
+brand: Wilson
+model: Blade 100 v10
+year: 2026
+pattern: {mains: 16, crosses: 19}
+tension:
+  kg: [21, 26]
+  lb: [47, 57]
+mains_skip: [8H, 8T]
+one_piece:
+  length_m: 11.6
+  mains:
+    start: head
+    tie_off: [6H]
+  crosses:
+    start: 9T
+    tie_off: [6H]
+two_pieces:
+  mains_m: 6.1
+  crosses_m: 5.5
+  mains:
+    start: head
+    tie_off: [6H]
+  crosses:
+    start: 8H
+    tie_off: [5H, 6T]
+source: {type: manufacturer, url: 'https://storage.googleapis.com/wilson-public/stringing/20260306_Blade_v10_100_StringingInstructions.pdf'}
+status: proposed

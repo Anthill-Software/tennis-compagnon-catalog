@@ -1,0 +1,23 @@
+# HEAD Graphene 360+ Gravity S
+brand: HEAD
+model: Graphene 360+ Gravity S
+year: 2021
+pattern: {mains: 16, crosses: 20}
+tension:
+  kg: [22, 26]
+  lb: [48, 57]
+mains_skip: [7T, 9T, 9H, 7H]
+two_pieces:
+  mains_m: 6.5
+  crosses_m: 5.5
+  mains:
+    start: throat
+    tie_off: [8T]
+  crosses:
+    starting_knot: 8H
+    start: 7H
+    tie_off: [6T]
+length_m: 12.0
+recommended_string: HEAD Velocity 1.30
+source: {type: manufacturer, title: HEAD Tennis Stringing Instructions 2021, page: 27}
+status: proposed

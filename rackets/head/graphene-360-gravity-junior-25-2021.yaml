@@ -1,0 +1,24 @@
+# HEAD Graphene 360+ Gravity Junior 25
+brand: HEAD
+model: Graphene 360+ Gravity Junior 25
+year: 2021
+pattern: {mains: 16, crosses: 19}
+tension:
+  kg: [24, 26]
+  lb: [48, 57]
+mains_skip: [7T, 9T, 9H, 7H]
+two_pieces:
+  mains_m: 6.5
+  crosses_m: 5.5
+  mains:
+    start: throat
+    tie_off: [8T]
+  crosses:
+    starting_knot: 5H
+    start: 7H
+    tie_off: [6T]
+length_m: 12.0
+recommended_string: HEAD Velocity
+source: {type: manufacturer, title: HEAD Tennis Stringing Instructions 2021, page: 22}
+status: proposed
+notes: The manufacturer's sheet prints 24-26 kg and 48-57 lb, which do not match; both are kept as printed.

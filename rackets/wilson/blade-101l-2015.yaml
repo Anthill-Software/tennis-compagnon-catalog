@@ -1,0 +1,28 @@
+# Wilson Blade 101L
+brand: Wilson
+model: Blade 101L
+year: 2015
+pattern: {mains: 16, crosses: 20}
+tension:
+  kg: [22, 26]
+  lb: [48, 58]
+mains_skip: [7T, 9T, 7H, 9H]
+one_piece:
+  length_m: 11.6
+  mains:
+    start: head
+    tie_off: [5H]
+  crosses:
+    start: 7H
+    tie_off: [12T]
+two_pieces:
+  mains_m: 6.1
+  crosses_m: 5.5
+  mains:
+    start: head
+    tie_off: [5H]
+  crosses:
+    start: 7H
+    tie_off: [12T, 4H]
+source: {type: manufacturer, url: 'https://storage.googleapis.com/wilson-public/stringing/Blade%20101L%202015.pdf'}
+status: proposed

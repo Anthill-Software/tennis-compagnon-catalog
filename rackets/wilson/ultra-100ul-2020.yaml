@@ -1,0 +1,28 @@
+# Wilson Ultra 100UL
+brand: Wilson
+model: Ultra 100UL
+year: 2020
+pattern: {mains: 16, crosses: 19}
+tension:
+  kg: [23, 27]
+  lb: [50, 60]
+mains_skip: [8T, 8H]
+one_piece:
+  length_m: 11.0
+  mains:
+    start: throat
+    tie_off: [7T]
+  crosses:
+    start: 8T
+    tie_off: [7H]
+two_pieces:
+  mains_m: 6.1
+  crosses_m: 5.2
+  mains:
+    start: throat
+    tie_off: [7T]
+  crosses:
+    start: 8H
+    tie_off: [7H, 6T]
+source: {type: manufacturer, url: 'https://storage.googleapis.com/wilson-public/stringing/Ultra100UL_2020.pdf'}
+status: proposed

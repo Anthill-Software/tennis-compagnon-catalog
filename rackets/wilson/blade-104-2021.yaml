@@ -1,0 +1,28 @@
+# Wilson Blade 104
+brand: Wilson
+model: Blade 104
+year: 2021
+pattern: {mains: 16, crosses: 19}
+tension:
+  kg: [22, 27]
+  lb: [50, 60]
+mains_skip: [8H, 7T, 9T]
+one_piece:
+  length_m: 11.6
+  mains:
+    start: head
+    tie_off: [6H]
+  crosses:
+    start: 8H
+    tie_off: [6T]
+two_pieces:
+  mains_m: 6.1
+  crosses_m: 5.5
+  mains:
+    start: head
+    tie_off: [6H]
+  crosses:
+    start: 8H
+    tie_off: [5H, 6T]
+source: {type: manufacturer, url: 'https://storage.googleapis.com/wilson-public/stringing/Wilson%20Blade%20104%202021.pdf'}
+status: proposed

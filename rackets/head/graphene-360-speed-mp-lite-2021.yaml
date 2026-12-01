@@ -1,0 +1,23 @@
+# HEAD Graphene 360+ Speed MP Lite
+brand: HEAD
+model: Graphene 360+ Speed MP Lite
+year: 2021
+pattern: {mains: 16, crosses: 19}
+tension:
+  kg: [22, 26]
+  lb: [48, 57]
+mains_skip: [7T, 9T, 9H, 7H]
+two_pieces:
+  mains_m: 6.5
+  crosses_m: 5.5
+  mains:
+    start: head
+    tie_off: [8H]
+  crosses:
+    starting_knot: 6H
+    start: 7H
+    tie_off: [9T]
+length_m: 12.0
+recommended_string: HEAD Lynx Tour 16
+source: {type: manufacturer, title: HEAD Tennis Stringing Instructions 2021, page: 3}
+status: proposed

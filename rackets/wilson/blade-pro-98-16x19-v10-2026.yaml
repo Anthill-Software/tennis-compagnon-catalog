@@ -1,0 +1,19 @@
+# Wilson Blade Pro 98 16x19 v10
+brand: Wilson
+model: Blade Pro 98 16x19 v10
+year: 2026
+pattern: {mains: 16, crosses: 19}
+tension:
+  kg: [21, 26]
+  lb: [47, 57]
+mains_skip: [7H, 9H, 7T, 9T]
+one_piece:
+  length_m: 11.0
+  mains:
+    start: head
+    tie_off: [8H]
+  crosses:
+    start: 7H
+    tie_off: [6T]
+source: {type: manufacturer, url: 'https://storage.googleapis.com/wilson-public/stringing/20260219_Blade_v10_Pro_98_16x19_StringingInstructions.pdf'}
+status: proposed

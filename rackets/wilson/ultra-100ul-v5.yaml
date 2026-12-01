@@ -1,0 +1,20 @@
+# Wilson Ultra 100UL v5
+brand: Wilson
+model: Ultra 100UL v5
+year: 2025
+pattern: {mains: 16, crosses: 19}
+tension:
+  kg: [21, 26]
+  lb: [47, 57]
+mains_skip: [8H, 8T]
+two_pieces:
+  mains_m: 6.1
+  crosses_m: 6.1
+  mains:
+    start: throat
+    tie_off: [6T]
+  crosses:
+    start: 8H
+    tie_off: [6H, 6T]
+source: {type: manufacturer, url: 'https://storage.googleapis.com/wilson-public/stringing/Wilson_Ultra_v5_100UL.pdf'}
+status: proposed

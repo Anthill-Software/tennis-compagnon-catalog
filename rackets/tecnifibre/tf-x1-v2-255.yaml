@@ -1,0 +1,10 @@
+# Tecnifibre TF-X1 V2 255
+brand: Tecnifibre
+model: TF-X1 V2 255
+head_size: {cm2: 645, in2: 100}
+pattern: {mains: 16, crosses: 19}
+source:
+  type: manufacturer
+  url: https://www.tecnifibre.com/en/products/tf-x1-v2-255
+  note: Pattern and head size from the product page; no stringing sheet found yet (holes, knots, lengths).
+status: proposed

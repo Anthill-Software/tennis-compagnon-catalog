@@ -1,0 +1,23 @@
+# HEAD Graphene 360+ Extreme PRO
+brand: HEAD
+model: Graphene 360+ Extreme PRO
+year: 2021
+pattern: {mains: 16, crosses: 19}
+tension:
+  kg: [22, 26]
+  lb: [48, 57]
+mains_skip: [8T, 8H]
+two_pieces:
+  mains_m: 6.5
+  crosses_m: 5.5
+  mains:
+    start: throat
+    tie_off: [7T]
+  crosses:
+    starting_knot: 7H
+    start: 8H
+    tie_off: [6T]
+length_m: 12.0
+recommended_string: HEAD Lynx Tour 17
+source: {type: manufacturer, title: HEAD Tennis Stringing Instructions 2021, page: 12}
+status: proposed
